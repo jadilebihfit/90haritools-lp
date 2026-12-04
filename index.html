@@ -29,7 +29,8 @@ a{color:inherit}
 .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
 .lime{color:var(--lime)}.yel{color:var(--yel)}
 section{padding:96px 0;position:relative}
-.glow{position:relative;isolation:isolate}
+.glow{position:relative;isolation:isolate;overflow:hidden}
+html,body{overflow-x:clip}
 .glow:before{content:"";position:absolute;z-index:-1;width:720px;height:720px;border-radius:50%;background:radial-gradient(closest-side,rgba(212,245,60,.10),transparent);pointer-events:none}
 .glow.l:before{left:-360px;top:10%}.glow.r:before{right:-360px;top:10%}.glow.c:before{left:50%;top:50%;transform:translate(-50%,-50%)}
 
@@ -61,6 +62,7 @@ section{padding:96px 0;position:relative}
 /* promo + nav */
 .promo{position:sticky;top:0;z-index:50;background:var(--lime);color:var(--ink);font-size:13.5px;font-weight:600}
 .promo .wrap{display:flex;align-items:center;justify-content:center;gap:14px;min-height:40px;flex-wrap:wrap;padding-top:5px;padding-bottom:5px}
+.promo .ps{display:none}
 .promo b{font-variant-numeric:tabular-nums;font-weight:800}
 .promo a{background:var(--ink);color:var(--lime);text-decoration:none;font-weight:700;padding:4px 12px;border-radius:6px;font-size:12.5px}
 nav.top{border-bottom:1px solid var(--line)}
@@ -68,6 +70,7 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:.02em;text-decoration:none}
 .logo .lg{width:32px;height:32px}
 .logo span{color:var(--lime)}
+.logo b{font-weight:800}
 nav.top ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--mut);align-items:center;font-weight:500}
 nav.top ul a{text-decoration:none}nav.top ul a:hover{color:var(--tx)}
 nav.top .nb{background:var(--lime);color:var(--ink);padding:8px 16px;border-radius:8px;font-weight:700}
@@ -104,7 +107,9 @@ nav.top .nb{background:var(--lime);color:var(--ink);padding:8px 16px;border-radi
 /* grids */
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
 .g2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:48px}
-@media(max-width:860px){.g3,.g2{grid-template-columns:1fr}}
+@media(max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+@media(min-width:641px) and (max-width:960px){.kf-col{grid-template-columns:1fr 1fr}}
+@media(min-width:641px) and (max-width:860px){.g3{grid-template-columns:repeat(3,1fr);gap:12px}.g3 .box{padding:16px}.toc{grid-template-columns:repeat(2,1fr)!important}}
 
 /* produk */
 .prod{padding:22px}
@@ -247,6 +252,70 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
 .lb img{max-height:94vh;max-width:100%;border-radius:8px}
 .lb button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
 
+
+/* ===== responsive HP / tablet ===== */
+@media(max-width:960px){
+  section{padding:72px 0}
+  .proof{gap:36px}
+}
+@media(max-width:640px){
+  body{font-size:14.5px}
+  section{padding:60px 0}
+  .wrap{padding:0 18px}
+  .promo{font-size:12.5px}
+  .promo .wrap{flex-wrap:nowrap;gap:10px;min-height:38px}
+  .promo .pl{display:none}.promo .ps{display:inline}
+  .promo .wrap>span{white-space:nowrap}
+  .promo a{padding:4px 10px;font-size:11.5px;white-space:nowrap}
+  nav.top .wrap{height:58px}
+  .logo{font-size:16px}.logo .lg{width:28px;height:28px}
+  nav.top .nb{padding:7px 12px;font-size:13px}
+  .hero{padding:40px 0 20px}
+  .hero h1{font-size:34px}
+  .hero p.lead{font-size:15px}
+  .hero .btn{width:100%}
+  .hero-vis{gap:12px}
+  .hero-vis:before,.hero-vis:after{display:none}
+  .hv-bonus{gap:12px}
+  .stats{margin-top:40px;gap:10px}
+  .stat b{font-size:28px}
+  .h2{font-size:27px}
+  .sub{font-size:14.5px}
+  .g3,.g2{margin-top:32px;gap:14px}
+  .g3 .has-ic{margin-top:26px}
+  .prod{padding:18px}.prod h3{font-size:19px}
+  .stage{padding-bottom:56px}.stage .phone{width:230px}.podium{width:300px;height:110px}
+  .mini{gap:8px}.mini .box{padding:12px 10px}.mini b{font-size:21px}.mini span{font-size:11px;line-height:1.35;display:block}
+  blockquote{font-size:15.5px}
+  .proof .btn,.why .btn{width:100%}
+  .slide{flex-basis:220px}
+  .track{margin:0 -18px;padding:4px 18px 20px}
+  .car-nav span{font-size:11.5px}
+  .toc{gap:10px}.toc .box{padding:14px}
+  .kf{margin-top:36px}.kf-mid{width:230px}
+  .kf-col{gap:14px}
+  /* tabel jadi kartu per baris */
+  .tbl-wrap{border:0;background:none;overflow:visible;margin-top:32px}
+  table,tbody,tr,td{display:block;min-width:0;width:100%}
+  thead{display:none}
+  tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+  td{border:0!important;padding:10px 16px;display:flex;gap:12px;justify-content:space-between;text-align:right;font-size:13.5px}
+  td:first-child{width:100%;display:block;text-align:left;color:var(--lime);font-weight:700;background:var(--card2);border-bottom:1px solid var(--line)!important;padding:12px 16px}
+  td[data-l]:before{content:attr(data-l);color:var(--mut2);font-weight:600;text-align:left;flex:0 0 42%;font-size:12.5px}
+  td.us{background:rgba(212,245,60,.06)}
+  .hint{display:none!important}
+  .price-box{padding:22px 18px;margin-top:32px}
+  .big{font-size:48px}
+  .cd>span{flex-basis:100%;margin:0 0 2px}
+  .cd div{flex:1}
+  .faq{margin-top:28px}
+  .closing{padding:72px 0}
+  .closing .h2{font-size:28px}
+  .closing .btn{width:100%}
+  .ft ul{gap:10px 28px}
+  .sticky .wrap{height:62px}.sticky .p{font-size:19px}
+}
+
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -255,12 +324,12 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
 <body>
 
 <div class="promo"><div class="wrap">
-  <span>🔥 Harga promo hari ini, balik ke <s>Rp299.000</s> dalam <b class="cd-inline">--:--:--</b></span>
+  <span>🔥 <span class="pl">Harga promo hari ini, balik ke <s>Rp299.000</s> dalam </span><span class="ps">Promo berakhir </span><b class="cd-inline">--:--:--</b></span>
   <a href="#beli">Ambil sekarang</a>
 </div></div>
 
 <nav class="top"><div class="wrap">
-  <a class="logo" href="#"><img class="lg" src="assets/img/icon.svg" alt="" width="32" height="32">LEBIH<span>FIT</span></a>
+  <a class="logo" href="#"><img class="lg" src="assets/img/icon.svg" alt="" width="32" height="32"><b>LEBIH<span>FIT</span></b></a>
   <ul>
     <li><a href="#isi">Isi ebook</a></li>
     <li><a href="#tools">Tools</a></li>
@@ -574,7 +643,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
 <footer><div class="wrap">
   <div class="ft">
     <div>
-      <a class="logo" href="#"><img class="lg" src="assets/img/icon.svg" alt="" width="32" height="32">LEBIH<span>FIT</span></a>
+      <a class="logo" href="#"><img class="lg" src="assets/img/icon.svg" alt="" width="32" height="32"><b>LEBIH<span>FIT</span></b></a>
       <p><b>LEBIHFIT</b> · Lebih sedikit alasan, lebih fit. Ebook dan tools diet hemat buat anak kos, karyawan, dan anak gym.</p>
       <a class="ig" href="https://www.instagram.com/lebihfit/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@lebihfit</a>
     </div>
@@ -602,6 +671,9 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
 <script>
 const CHECKOUT="https://lynk.id/lebihfit/rp7zvy3pqozr/checkout?type=detail&token=.eJyrVipILErMLVayUoqOVdJRKslMzk4tgXOTMlPiC4oyk1OBAgZAfmFJJZCfn6JkZaijVJxaXJwJZCqB9OWXJObAlcIFSvMySyD80pLceLhV1bVKtQA9XSbt.axLyIA.svUUYzkV6lAWys7bKICnUuUFlUc";
 document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=CHECKOUT;a.target="_blank";a.rel="noopener"});
+
+// label kolom tabel (dipakai tampilan HP)
+document.querySelectorAll('table').forEach(t=>{const hs=[...t.querySelectorAll('thead th')].map(h=>h.textContent);t.querySelectorAll('tbody tr').forEach(r=>[...r.children].forEach((td,i)=>{if(i){td.dataset.l=hs[i];td.innerHTML=`<div>${td.innerHTML}</div>`}}))});
 
 // countdown ke tengah malam (promo harian)
 const pad=n=>String(n).padStart(2,"0");
