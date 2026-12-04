@@ -64,8 +64,14 @@ nav.top .login{border:1px solid var(--line);padding:7px 16px;border-radius:99px;
 .hero p.lead{font-size:18px;color:#cfcfcf;max-width:520px}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .hero-vis{position:relative;height:560px}
-.hero-vis .cover{position:absolute;left:0;top:40px;width:58%;border-radius:10px;transform:rotate(-5deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.06)}
-.hero-vis .phone{position:absolute;right:0;top:0;width:52%}
+.hv{position:absolute;margin:0}
+.hv img{width:100%;border-radius:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.07)}
+.hv figcaption{position:absolute;top:-10px;left:12px;background:var(--lime);color:var(--ink);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:99px}
+.hv figcaption.y{background:var(--yel)}
+.hv.bel{left:0;top:0;width:36%;transform:rotate(-10deg);z-index:1}
+.hv.cover{left:16%;top:34px;width:46%;transform:rotate(-3deg);z-index:2}
+.hv.kal{left:2%;bottom:6px;width:58%;transform:rotate(4deg);z-index:3}
+.hero-vis .phone{position:absolute;right:0;top:10px;width:44%;z-index:4}
 .phone{background:#000;border-radius:34px;padding:9px;box-shadow:0 0 0 1px #2c2c2c,0 40px 80px -30px rgba(0,0,0,.9),0 0 60px -20px rgba(212,245,60,.25)}
 .phone video,.phone img{width:100%;aspect-ratio:5/8;object-fit:cover;border-radius:26px;background:#111}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:56px}
@@ -90,6 +96,7 @@ nav.top .login{border:1px solid var(--line);padding:7px 16px;border-radius:99px;
 .prod h3{font-size:26px;font-family:Anton;font-weight:400;text-transform:uppercase;letter-spacing:.02em}
 .prod.eb{background:linear-gradient(160deg,#2a2200 0%,var(--card) 55%)}
 .prod.tl{background:linear-gradient(160deg,#1e2a05 0%,var(--card) 55%)}
+.prod.bn .thumbs{height:150px}
 .prod .thumbs{display:flex;gap:10px;margin:18px 0 6px;height:190px}
 .prod .thumbs{overflow:hidden}
 @media(max-width:520px){.prod .thumbs{height:auto}.prod .thumbs img{flex:1 1 0;min-width:0;height:auto!important;object-fit:cover}}
@@ -232,7 +239,7 @@ footer .wrap{display:grid;gap:14px}
     <li><a href="#tools">Tools</a></li>
     <li><a href="#banding">Perbandingan</a></li>
     <li><a href="#faq">FAQ</a></li>
-    <li class="l"><a class="login" href="https://transformasi.jadilebihfit.xyz/" target="_blank" rel="noopener">Masuk tools</a></li>
+    <li class="l"><a class="login" href="#beli">Beli paket</a></li>
   </ul>
 </div></nav>
 
@@ -245,12 +252,13 @@ footer .wrap{display:grid;gap:14px}
       <p class="lead">Ebook <b>Diet Hemat & Gym Pintar</b> ngajarin kenapa dan caranya. Tools LEBIHFIT ngitungin kalori, protein, dan latihanmu tiap hari. Satu paket, sekali bayar.</p>
       <div class="ctas">
         <a class="btn" href="#beli">Ambil paketnya, Rp99.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn ghost" href="https://transformasi.jadilebihfit.xyz/" target="_blank" rel="noopener">Sudah beli? Masuk</a>
       </div>
       <p class="micro">Sekali bayar · ebook PDF + akses tools · pembayaran aman via Lynk.id</p>
     </div>
     <div class="hero-vis">
-      <img class="cover" src="assets/img/eb-001.jpg" alt="Cover ebook Diet Hemat & Gym Pintar Edisi 2026">
+      <figure class="hv bel"><img src="assets/img/bel-001.jpg" alt="Bonus Daftar Belanja 90 Hari"><figcaption>Bonus · Daftar Belanja</figcaption></figure>
+      <figure class="hv cover"><img src="assets/img/eb-001.jpg" alt="Cover ebook Diet Hemat & Gym Pintar Edisi 2026"><figcaption class="y">Ebook 149 hlm</figcaption></figure>
+      <figure class="hv kal"><img src="assets/img/kal-001.jpg" alt="Bonus Kalender Menu 90 Hari"><figcaption>Bonus · Kalender Menu</figcaption></figure>
       <div class="phone"><video src="assets/vid/sisa_kalori.mp4" poster="assets/img/app-sisa_kalori.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
     </div>
   </div>
@@ -291,7 +299,7 @@ footer .wrap{display:grid;gap:14px}
 <section style="padding-top:20px"><div class="wrap">
   <div class="center reveal">
     <span class="eyebrow">Yang kamu dapat</span>
-    <h2 class="disp" style="margin-top:16px">Dua hal yang <span class="lime">saling ngelengkapin.</span></h2>
+    <h2 class="disp" style="margin-top:16px">4 produk, <span class="lime">satu paket.</span></h2>
     <p class="split-line">Ebook jelasin <span style="color:var(--yel)">kenapa</span>. Tools ngurus <span class="lime">hariannya</span>.</p>
   </div>
   <div class="grid2">
@@ -320,6 +328,26 @@ footer .wrap{display:grid;gap:14px}
         <li>Atur porsi pakai tombol (½ porsi, 2 porsi), kalori kehitung ulang</li>
         <li>Program latihan + Mode Gym dengan timer istirahat</li>
         <li>Progress mingguan & 90 hari, peta konsistensi + streak</li>
+      </ul>
+    </div>
+    <div class="card prod bn reveal">
+      <span class="tag">Bonus 1 · Printable PDF</span>
+      <h3>Kalender Menu 90 Hari ala Warteg</h3>
+      <div class="thumbs"><img src="assets/img/kal-001.jpg" alt=""><img src="assets/img/kal-002.jpg" alt=""></div>
+      <ul class="chk">
+        <li>Menu harian hari ke-1 sampai 90: sarapan, siang, malam, snack</li>
+        <li>Dua versi: Cutting & Bulking</li>
+        <li>Semua lauk ada di warteg, kalori & protein sudah dihitung</li>
+      </ul>
+    </div>
+    <div class="card prod bn reveal">
+      <span class="tag">Bonus 2 · Printable PDF</span>
+      <h3>Daftar Belanja Protein 13 Minggu</h3>
+      <div class="thumbs"><img src="assets/img/bel-001.jpg" alt=""><img src="assets/img/bel-002.jpg" alt=""></div>
+      <ul class="chk">
+        <li>3 pilihan budget: ±Rp150rb, ±Rp250rb, ±Rp350rb per minggu</li>
+        <li>Total biaya 90 hari & perkiraan protein per hari</li>
+        <li>Checklist 13 minggu + ide masakan tiap minggu</li>
       </ul>
     </div>
   </div>
