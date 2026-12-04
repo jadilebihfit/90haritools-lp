@@ -300,15 +300,13 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
   .toc{gap:10px}.toc .box{padding:14px}
   .kf{margin-top:36px}.kf-mid{width:230px}
   .kf-col{gap:14px}
-  /* tabel jadi kartu per baris */
-  .tbl-wrap{border:0;background:none;overflow:visible;margin-top:32px}
-  table,tbody,tr,td{display:block;min-width:0;width:100%}
-  thead{display:none}
-  tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
-  td{border:0!important;padding:10px 16px;display:flex;gap:12px;justify-content:space-between;text-align:right;font-size:13.5px}
-  td:first-child{width:100%;display:block;text-align:left;color:var(--lime);font-weight:700;background:var(--card2);border-bottom:1px solid var(--line)!important;padding:12px 16px}
-  td[data-l]:before{content:attr(data-l);color:var(--mut2);font-weight:600;text-align:left;flex:0 0 42%;font-size:12.5px}
-  td.us{background:rgba(212,245,60,.06)}
+  /* tabel tetap 4 kolom, dipadatkan */
+  .tbl-wrap{margin-top:28px;overflow:visible}
+  table{min-width:0;font-size:11px;line-height:1.4;table-layout:fixed}
+  th,td{padding:9px 6px;overflow-wrap:anywhere}
+  th:first-child,td:first-child{width:25%;padding-left:10px;font-size:10.5px;overflow-wrap:normal}
+  thead th{font-size:10px;letter-spacing:0;padding-top:11px;padding-bottom:11px}
+  th .full{display:none}th .short{display:inline!important}
   .hint{display:none!important}
   .price-box{padding:22px 18px;margin-top:32px}
   .big{font-size:48px}
@@ -543,7 +541,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
   </div>
   <div class="tbl-wrap reveal">
     <table>
-      <thead><tr><th></th><th class="us">Paket LEBIHFIT</th><th>Aplikasi kalori luar</th><th>Personal trainer / ahli gizi</th></tr></thead>
+      <thead><tr><th></th><th class="us"><span class="full">Paket LEBIHFIT</span><span class="short" style="display:none">LEBIHFIT</span></th><th><span class="full">Aplikasi kalori luar</span><span class="short" style="display:none">App kalori luar</span></th><th><span class="full">Personal trainer / ahli gizi</span><span class="short" style="display:none">PT / ahli gizi</span></th></tr></thead>
       <tbody>
         <tr><td>Biaya</td><td class="us"><span class="y">Rp99.000</span>, sekali bayar</td><td>Gratis terbatas, premium langganan bulanan</td><td>Ratusan ribu sampai jutaan per bulan</td></tr>
         <tr><td>Makanan Indonesia</td><td class="us"><span class="y">Warteg, rumahan, mall & resto lokal</span></td><td>Banyak makanan luar, lokal sering nggak ada</td><td>Tergantung orangnya</td></tr>
@@ -647,9 +645,6 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
 <script>
 const CHECKOUT="https://lynk.id/lebihfit/rp7zvy3pqozr/checkout?type=detail&token=.eJyrVipILErMLVayUoqOVdJRKslMzk4tgXOTMlPiC4oyk1OBAgZAfmFJJZCfn6JkZaijVJxaXJwJZCqB9OWXJObAlcIFSvMySyD80pLceLhV1bVKtQA9XSbt.axLyIA.svUUYzkV6lAWys7bKICnUuUFlUc";
 document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=CHECKOUT;a.target="_blank";a.rel="noopener"});
-
-// label kolom tabel (dipakai tampilan HP)
-document.querySelectorAll('table').forEach(t=>{const hs=[...t.querySelectorAll('thead th')].map(h=>h.textContent);t.querySelectorAll('tbody tr').forEach(r=>[...r.children].forEach((td,i)=>{if(i){td.dataset.l=hs[i];td.innerHTML=`<div>${td.innerHTML}</div>`}}))});
 
 // countdown ke tengah malam (promo harian)
 const pad=n=>String(n).padStart(2,"0");
