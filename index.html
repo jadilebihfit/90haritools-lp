@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LEBIHFIT · Diet Hemat & Gym Pintar 90 Hari — Ebook + Tools</title>
+<meta name="description" content="Ebook 149 halaman Diet Hemat & Gym Pintar + tools LEBIHFIT: hitung kalori makanan warteg & mall, program latihan, dan progress 90 hari.">
+<meta property="og:title" content="Diet Hemat & Gym Pintar 90 Hari — LEBIHFIT">
+<meta property="og:description" content="Ebook 149 halaman + tools tracker kalori & latihan. Makan warteg, tetap turun lemak.">
+<meta property="og:image" content="assets/img/eb-001.jpg">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0b; --bg2:#111; --card:#161616; --card2:#1c1c1c; --line:#272727;
+  --lime:#d4f53c; --lime2:#b8dc1e; --ink:#0b0b0b; --yel:#f4c000;
+  --tx:#f2f2f2; --mut:#9a9a9a; --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.lime{color:var(--lime)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);border:1px solid #3a4a12;background:#151a07;padding:6px 12px;border-radius:99px}
+section{padding:88px 0}
+h2.disp{font-size:clamp(34px,6vw,60px)}
+.sub{color:var(--mut);font-size:17px;max-width:640px;margin-top:14px}
+.center{text-align:center}.center .sub{margin-left:auto;margin-right:auto}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--lime);color:var(--ink);font-weight:800;font-size:17px;padding:17px 28px;border-radius:99px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 0 0 0 rgba(212,245,60,.5)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(212,245,60,.55)}
+.btn svg{width:18px;height:18px}
+.btn.ghost{background:transparent;color:var(--tx);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:#444;box-shadow:none}
+.micro{font-size:13px;color:var(--mut);margin-top:12px}
+
+/* promo bar */
+.promo{position:sticky;top:0;z-index:50;background:var(--lime);color:var(--ink);font-size:14px;font-weight:600}
+.promo .wrap{display:flex;align-items:center;justify-content:center;gap:14px;min-height:42px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.promo b{font-variant-numeric:tabular-nums;font-weight:800}
+.promo a{background:var(--ink);color:var(--lime);text-decoration:none;font-weight:700;padding:5px 14px;border-radius:99px;font-size:13px}
+nav.top{border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Anton;font-size:22px;letter-spacing:.04em;text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--lime);display:grid;place-items:center}
+.logo i svg{width:16px;height:16px}
+nav.top ul{display:flex;gap:26px;list-style:none;font-size:14px;color:var(--mut);align-items:center}
+nav.top ul a{text-decoration:none}nav.top ul a:hover{color:var(--tx)}
+nav.top .login{border:1px solid var(--line);padding:7px 16px;border-radius:99px;color:var(--tx)}
+@media(max-width:760px){nav.top ul li:not(.l){display:none}}
+
+/* hero */
+.hero{padding:64px 0 72px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-200px -200px auto auto;width:640px;height:640px;background:radial-gradient(closest-side,rgba(212,245,60,.16),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(46px,8vw,92px);margin:20px 0 18px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p.lead{font-size:18px;color:#cfcfcf;max-width:520px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-vis{position:relative;height:560px}
+.hero-vis .cover{position:absolute;left:0;top:40px;width:58%;border-radius:10px;transform:rotate(-5deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.06)}
+.hero-vis .phone{position:absolute;right:0;top:0;width:52%}
+.phone{background:#000;border-radius:34px;padding:9px;box-shadow:0 0 0 1px #2c2c2c,0 40px 80px -30px rgba(0,0,0,.9),0 0 60px -20px rgba(212,245,60,.25)}
+.phone video,.phone img{width:100%;aspect-ratio:5/8;object-fit:cover;border-radius:26px;background:#111}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.stat b{display:block;font-family:Anton;font-size:40px;font-weight:400;color:var(--lime);line-height:1}
+.stat span{font-size:13px;color:var(--mut)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-vis{height:400px;max-width:460px;margin:0 auto;width:100%}.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
+@media(max-width:860px){.grid3,.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.card h3{font-size:20px;font-weight:800;margin:14px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.ic{width:46px;height:46px;border-radius:14px;background:#1f2610;color:var(--lime);display:grid;place-items:center}
+.ic svg{width:22px;height:22px}
+.num{font-family:Anton;color:var(--lime);font-size:15px;letter-spacing:.1em}
+
+.prod{display:flex;flex-direction:column}
+.prod .tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.prod h3{font-size:26px;font-family:Anton;font-weight:400;text-transform:uppercase;letter-spacing:.02em}
+.prod.eb{background:linear-gradient(160deg,#2a2200 0%,var(--card) 55%)}
+.prod.tl{background:linear-gradient(160deg,#1e2a05 0%,var(--card) 55%)}
+.prod .thumbs{display:flex;gap:10px;margin:18px 0 6px;height:190px}
+.prod .thumbs{overflow:hidden}
+@media(max-width:520px){.prod .thumbs{height:auto}.prod .thumbs img{flex:1 1 0;min-width:0;height:auto!important;object-fit:cover}}
+.prod .thumbs img{height:100%;width:auto;border-radius:10px;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+ul.chk{list-style:none;margin-top:14px;display:grid;gap:10px}
+ul.chk li{position:relative;padding-left:30px;font-size:15px;color:#d6d6d6}
+ul.chk li:before{content:"";position:absolute;left:0;top:3px;width:19px;height:19px;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b0b0b' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat}
+.prod.eb ul.chk li:before{background-color:var(--yel)}
+.split-line{font-size:20px;font-weight:700;margin-top:16px}
+
+/* proof */
+.proof{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.proof .phone{max-width:330px;margin:0 auto}
+blockquote{font-size:22px;line-height:1.45;font-weight:600;border-left:3px solid var(--lime);padding-left:20px;margin:26px 0}
+.mini-stats{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0 28px}
+.mini-stats div b{display:block;font-family:Anton;font-size:30px;color:var(--lime);font-weight:400}
+.mini-stats div span{font-size:13px;color:var(--mut)}
+@media(max-width:860px){.proof{grid-template-columns:1fr}}
+
+/* carousel */
+.car{position:relative;margin-top:40px}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 22px;scrollbar-width:none;margin:0 -20px}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 300px;scroll-snap-align:start;cursor:zoom-in}
+.slide img{width:100%;aspect-ratio:595/842;object-fit:cover;border-radius:12px;box-shadow:0 0 0 1px rgba(255,255,255,.08);background:#fff;transition:transform .2s}
+.slide:hover img{transform:translateY(-4px)}
+.slide.land{flex-basis:420px}.slide.land img{aspect-ratio:842/596}
+.slide small{display:block;margin-top:12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--lime);font-weight:700}
+.slide p{font-weight:700;font-size:15px;line-height:1.35;margin-top:4px}
+.car-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:8px;align-items:center}
+.car-nav span{margin-right:auto;font-size:13px;color:var(--mut)}
+.car-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--tx);cursor:pointer;font-size:18px}
+.car-nav button:hover{border-color:var(--lime);color:var(--lime)}
+
+/* toc */
+.toc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin-top:40px;counter-reset:b}
+.toc li{list-style:none;display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.toc li b{font-family:Anton;font-weight:400;font-size:28px;color:var(--yel);line-height:1;min-width:40px}
+.toc li strong{display:block;font-size:16px}
+.toc li span{font-size:14px;color:var(--mut)}
+@media(max-width:760px){.toc{grid-template-columns:1fr}}
+
+/* features */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.feat:first-of-type{border-top:0}
+.feat.rev .f-vis{order:2}
+.f-vis{display:flex;justify-content:center}
+.f-vis .phone{width:300px}
+.f-vis.two{gap:18px}.f-vis.two .phone{width:240px}.f-vis.two .phone:nth-child(2){margin-top:60px}
+.feat .num{font-size:48px;line-height:1;display:block;margin-bottom:12px}
+.feat h3{font-size:clamp(26px,3.4vw,36px);font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.08}
+.feat p{color:#c9c9c9;margin-top:14px}
+.feat .note{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px;color:#cfcfcf}
+.feat .note b{color:var(--lime)}
+.rec{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-top:12px}
+.rec:before{content:"";width:7px;height:7px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 8px #ff4d4d}
+@media(max-width:860px){.feat{grid-template-columns:1fr;gap:32px}.feat.rev .f-vis{order:0}.f-vis.two .phone{width:46%}}
+
+/* bonus */
+.bonus{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bonus .card img{border-radius:10px;margin-bottom:18px;box-shadow:0 0 0 1px rgba(255,255,255,.08);cursor:zoom-in}
+.pill{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:4px 10px;border-radius:99px}
+
+/* compare */
+.tbl-wrap{overflow-x:auto;margin-top:40px;border:1px solid var(--line);border-radius:var(--r)}
+table{width:100%;border-collapse:collapse;min-width:720px;font-size:15px}
+th,td{padding:18px 20px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+thead th{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);font-weight:700;background:var(--card)}
+thead th.us{color:var(--ink);background:var(--lime)}
+td.us{background:#151a07;font-weight:600}
+td:first-child{color:var(--mut);font-weight:600;width:22%}
+.y{color:var(--lime);font-weight:700}.n{color:#ff6b6b;font-weight:700}
+.hint{font-size:13px;color:var(--mut);margin-top:10px;display:none}
+@media(max-width:760px){.hint{display:block}}
+.warn{margin-top:28px;border:1px dashed #5a3a3a;background:#1a1111;border-radius:var(--r);padding:24px 26px}
+.warn h4{font-size:17px;margin-bottom:8px}
+.warn ul{padding-left:20px;color:#d0b4b4;font-size:15px;display:grid;gap:4px}
+
+/* pricing */
+.price-box{max-width:620px;margin:44px auto 0;background:var(--card);border:1px solid #3a4a12;border-radius:28px;padding:38px;position:relative;box-shadow:0 0 80px -30px rgba(212,245,60,.35)}
+.price-box .strike{color:var(--mut);text-decoration:line-through;font-size:20px}
+.price-box .big{font-family:Anton;font-size:76px;line-height:1;color:var(--lime);margin:6px 0}
+.save{display:inline-block;background:#2a3410;color:var(--lime);font-weight:800;font-size:13px;padding:6px 12px;border-radius:99px}
+.cd{display:flex;gap:10px;margin:24px 0 6px;align-items:center;flex-wrap:wrap}
+.cd>span{font-size:14px;color:var(--mut);margin-right:6px}
+.cd div{background:var(--bg);border:1px solid var(--line);border-radius:12px;min-width:66px;text-align:center;padding:8px 6px}
+.cd div b{display:block;font-family:Anton;font-size:28px;font-weight:400;line-height:1.1;font-variant-numeric:tabular-nums}
+.cd div small{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.price-box .btn{width:100%;margin-top:26px;font-size:18px;padding:20px}
+.pay{font-size:13px;color:var(--mut);text-align:center;margin-top:12px}
+
+/* faq */
+.faq{max-width:780px;margin:40px auto 0}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:700;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:16px;font-size:26px;color:var(--lime);transition:transform .2s;font-weight:400}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:#bdbdbd;padding:0 0 22px;font-size:15px}
+
+/* closing */
+.closing{text-align:center;padding:110px 0;background:radial-gradient(ellipse at center,rgba(212,245,60,.12),transparent 65%)}
+.closing h2{font-size:clamp(38px,7vw,74px)}
+.closing p{color:#c9c9c9;max-width:600px;margin:20px auto 30px;font-size:17px}
+
+footer{border-top:1px solid var(--line);padding:44px 0;font-size:13px;color:var(--mut)}
+footer .wrap{display:grid;gap:14px}
+
+/* sticky bar */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(11,11,11,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+.sticky.on{transform:none}
+.sticky .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:72px}
+.sticky s{color:var(--mut);font-size:13px;margin-right:6px}
+.sticky .p{font-family:Anton;font-size:26px;color:var(--lime)}
+.sticky .btn{padding:13px 22px;font-size:15px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:94vh;max-width:100%;border-radius:8px}
+.lb button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:36px;cursor:pointer}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="promo"><div class="wrap">
+  <span>🔥 Harga promo hari ini, balik ke <s>Rp299.000</s> dalam <b class="cd-inline">--:--:--</b></span>
+  <a href="#beli">Ambil sekarang</a>
+</div></div>
+
+<nav class="top"><div class="wrap">
+  <a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="#0b0b0b"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></i>LEBIHFIT</a>
+  <ul>
+    <li><a href="#isi">Isi ebook</a></li>
+    <li><a href="#tools">Tools</a></li>
+    <li><a href="#banding">Perbandingan</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li class="l"><a class="login" href="https://transformasi.jadilebihfit.xyz/" target="_blank" rel="noopener">Masuk tools</a></li>
+  </ul>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">Ebook 149 halaman + Tools LEBIHFIT</span>
+      <h1 class="disp">Turun lemak 90 hari, <em>makan tetap di warteg.</em></h1>
+      <p class="lead">Ebook <b>Diet Hemat & Gym Pintar</b> ngajarin kenapa dan caranya. Tools LEBIHFIT ngitungin kalori, protein, dan latihanmu tiap hari. Satu paket, sekali bayar.</p>
+      <div class="ctas">
+        <a class="btn" href="#beli">Ambil paketnya, Rp99.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="https://transformasi.jadilebihfit.xyz/" target="_blank" rel="noopener">Sudah beli? Masuk</a>
+      </div>
+      <p class="micro">Sekali bayar · ebook PDF + akses tools · pembayaran aman via Lynk.id</p>
+    </div>
+    <div class="hero-vis">
+      <img class="cover" src="assets/img/eb-001.jpg" alt="Cover ebook Diet Hemat & Gym Pintar Edisi 2026">
+      <div class="phone"><video src="assets/vid/sisa_kalori.mp4" poster="assets/img/app-sisa_kalori.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>149</b><span>halaman ebook, 11 bab</span></div>
+    <div class="stat"><b>40+</b><span>lauk warteg dihitung kalori & proteinnya</span></div>
+    <div class="stat"><b>33</b><span>resep meal prep tinggi protein</span></div>
+    <div class="stat"><b>90</b><span>hari kalender menu siap ikut</span></div>
+  </div>
+</div></header>
+
+<!-- PROBLEM -->
+<section style="padding-top:40px"><div class="wrap">
+  <div class="center reveal">
+    <h2 class="disp">Kenapa diet kamu <span class="lime">selalu mentok?</span></h2>
+    <p class="sub">Tiga hal ini yang biasanya bikin orang berhenti. Nggak ada satu pun yang soal niat.</p>
+  </div>
+  <div class="grid3">
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6"/></svg></div>
+      <h3>Aplikasi kalori nggak kenal makananmu</h3>
+      <p>Cari "tempe bacem" atau "ayam rica" hasilnya kosong, atau isinya makanan bule. Akhirnya nebak-nebak, lama-lama capek, terus berhenti nyatet.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+      <h3>Dikira diet harus mahal</h3>
+      <p>Salad, dada ayam impor, catering diet ratusan ribu seminggu. Dompet nggak kuat, dietnya bubar di minggu kedua. Padahal warteg pun bisa, asal tahu cara milihnya.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/><path d="m17 15 4 4m0-4-4 4"/></svg></div>
+      <h3>Infonya saling tabrakan</h3>
+      <p>Satu konten bilang kardio puasa, satunya bilang jangan. Satunya lagi bilang nasi haram. Bingung mulai dari mana, ujungnya nggak mulai-mulai.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- SOLUTION -->
+<section style="padding-top:20px"><div class="wrap">
+  <div class="center reveal">
+    <span class="eyebrow">Yang kamu dapat</span>
+    <h2 class="disp" style="margin-top:16px">Dua hal yang <span class="lime">saling ngelengkapin.</span></h2>
+    <p class="split-line">Ebook jelasin <span style="color:var(--yel)">kenapa</span>. Tools ngurus <span class="lime">hariannya</span>.</p>
+  </div>
+  <div class="grid2">
+    <div class="card prod eb reveal">
+      <span class="tag">Ebook PDF · 149 halaman</span>
+      <h3>Diet Hemat & Gym Pintar</h3>
+      <div class="thumbs"><img src="assets/img/eb-001.jpg" alt=""><img src="assets/img/eb-032.jpg" alt=""><img src="assets/img/eb-067.jpg" alt=""></div>
+      <ul class="chk">
+        <li>11 bab, ditulis bahasa sehari-hari, didukung 42 referensi ilmiah</li>
+        <li>Hitung kalori gym day vs rest day, lengkap contoh hitungan</li>
+        <li>40+ lauk warteg + 12 paket warteg siap pesan</li>
+        <li>14 kategori makanan mall & minuman zero sugar di minimarket</li>
+        <li>33 resep meal prep + jadwal masak 2 jam</li>
+        <li>Program gym (PPL & Upper/Lower), workout rumah, kamus gerakan bergambar</li>
+        <li>Strategi diet 90 hari + tracker printable</li>
+      </ul>
+    </div>
+    <div class="card prod tl reveal">
+      <span class="tag">Tools LEBIHFIT · web app</span>
+      <h3>Tracker kalori & latihan</h3>
+      <div class="thumbs"><img src="assets/img/app-isi_data.jpg" alt=""><img src="assets/img/app-cari_makanan.jpg" alt=""><img src="assets/img/app-progress_90.jpg" alt=""></div>
+      <ul class="chk">
+        <li>Target kalori & makro otomatis dari data badanmu (rumus Mifflin-St Jeor)</li>
+        <li>Database makanan Indonesia: warteg, rumahan, sampai rendang & tempe bacem</li>
+        <li>Tab Mall & resto: McD, HokBen, Marugame, Solaria, Starbucks, boba</li>
+        <li>Atur porsi pakai tombol (½ porsi, 2 porsi), kalori kehitung ulang</li>
+        <li>Program latihan + Mode Gym dengan timer istirahat</li>
+        <li>Progress mingguan & 90 hari, peta konsistensi + streak</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- PROOF -->
+<section><div class="wrap">
+  <div class="proof">
+    <div class="reveal"><div class="phone"><video src="assets/vid/progress_90.mp4" poster="assets/img/app-progress_90.jpg" autoplay muted loop playsinline preload="metadata"></video></div></div>
+    <div class="reveal">
+      <span class="eyebrow">Bukan janji, ini rekaman layar asli</span>
+      <h2 class="disp" style="margin-top:16px">90 hari itu kerasa, <span class="lime">kalau kelihatan progresnya.</span></h2>
+      <p class="sub">Semua video di halaman ini direkam langsung dari tools LEBIHFIT, bukan mockup. Tiap hari kamu centang, tiap minggu kelihatan trennya, dan setelah 13 minggu peta konsistensimu penuh warna.</p>
+      <div class="mini-stats">
+        <div><b>13</b><span>minggu peta konsistensi</span></div>
+        <div><b>3</b><span>fase diet: fondasi, akselerasi, refine</span></div>
+        <div><b>1</b><span>layar buat seluruh harimu</span></div>
+      </div>
+      <blockquote>“Diet itu bukan soal makan sedikit, tapi makan dengan pintar. Nasi warteg, ayam bakar, tempe, dan minuman zero sugar sudah lebih dari cukup untuk mulai.”</blockquote>
+      <a class="btn" href="#beli">Ambil paketnya, Rp99.000</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- EBOOK PREVIEW -->
+<section id="isi" style="background:var(--bg2);border-top:1px solid var(--line)"><div class="wrap">
+  <div class="reveal">
+    <span class="eyebrow" style="color:var(--yel);border-color:#4a3c00;background:#1a1500">Intip isi ebook</span>
+    <h2 class="disp" style="margin-top:16px">Semua yang perlu kamu tahu buat diet, <span style="color:var(--yel)">ada di sini.</span></h2>
+    <p class="sub">Ini halaman asli dari dalam ebook. Bukan ringkasan, bukan cuplikan yang ditulis ulang.</p>
+  </div>
+  <div class="car" data-car>
+    <div class="track">
+      <div class="slide"><img loading="lazy" src="assets/img/eb-003.jpg" alt=""><small>Daftar isi · hal 3</small><p>11 bab, dari dasar kalori sampai strategi 90 hari</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-014.jpg" alt=""><small>Bab 2 · hal 14</small><p>Gym day vs rest day: kalorinya beda atau dirata-rata?</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-024.jpg" alt=""><small>Bab 3 · hal 24</small><p>Kartu lauk warteg: porsi, kalori, protein, harga</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-032.jpg" alt=""><small>Bab 3 · hal 32</small><p>Paket warteg siap pesan, tinggal tunjuk etalase</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-041.jpg" alt=""><small>Bab 4 · hal 41</small><p>Makan di mall tetap on track: steak house</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-056.jpg" alt=""><small>Bab 5 · hal 56</small><p>Minuman 0–10 kkal di minimarket</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-067.jpg" alt=""><small>Bab 6 · hal 67</small><p>Resep meal prep: ayam panggang kecap bawang putih</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-104.jpg" alt=""><small>Bab 7 · hal 104</small><p>Program PPL 3 hari seminggu</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-125.jpg" alt=""><small>Bab 10 · hal 125</small><p>Kamus gerakan bergambar: cara benar & salah</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-134.jpg" alt=""><small>Bab 11 · hal 134</small><p>Gambaran besar strategi diet 90 hari</p></div>
+      <div class="slide"><img loading="lazy" src="assets/img/eb-143.jpg" alt=""><small>Bab 11 · hal 143</small><p>Tracker hari 1–30, tinggal print & centang</p></div>
+    </div>
+    <div class="car-nav"><span>Geser buat halaman berikutnya, ketuk buat perbesar</span><button data-prev aria-label="Sebelumnya">←</button><button data-next aria-label="Berikutnya">→</button></div>
+  </div>
+
+  <h3 class="disp" style="font-size:30px;margin-top:70px">Daftar isi · <span style="color:var(--yel)">11 bab</span></h3>
+  <ol class="toc">
+    <li><b>01</b><div><strong>Kenalan dulu: kalori, protein & makro</strong><span>Tubuhmu itu dompet, kalori uangnya. Dasar yang wajib dipahami.</span></div></li>
+    <li><b>02</b><div><strong>Teori hitung kalori: gym day vs rest day</strong><span>Dijawab tuntas, lengkap dengan contoh hitungan.</span></div></li>
+    <li><b>03</b><div><strong>Menu warteg tinggi protein & murah</strong><span>Warteg itu surga anak gym, asal tahu cara milih & mesan.</span></div></li>
+    <li><b>04</b><div><strong>Makan di mall tetap on track</strong><span>14 kategori restoran, dari Jepang sampai Padang.</span></div></li>
+    <li><b>05</b><div><strong>Minuman zero sugar & low kalori</strong><span>Ganti minuman dulu, berat bisa turun tanpa ubah makanan.</span></div></li>
+    <li><b>06</b><div><strong>Meal prep: ayam, tempe, tahu, ikan & sayur</strong><span>33 resep. Masak 1–2 kali seminggu, makan sehat tiap hari.</span></div></li>
+    <li><b>07</b><div><strong>Program latihan di gym</strong><span>PPL 3 hari atau Upper/Lower 4 hari. Simpel & terukur.</span></div></li>
+    <li><b>08</b><div><strong>Kardio untuk diet</strong><span>Sebelum atau sesudah beban? Cuma weekend boleh? Kata riset.</span></div></li>
+    <li><b>09</b><div><strong>Workout di rumah</strong><span>Nggak punya membership? Badan sendiri + ransel cukup.</span></div></li>
+    <li><b>10</b><div><strong>Kamus gerakan bergambar</strong><span>Posisi awal-akhir, cara benar, kesalahan umum.</span></div></li>
+    <li><b>11</b><div><strong>Strategi diet 90 hari</strong><span>Peta lengkap minggu per minggu, plus cara atasi plateau.</span></div></li>
+  </ol>
+</div></section>
+
+<!-- TOOLS -->
+<section id="tools"><div class="wrap">
+  <div class="center reveal">
+    <span class="eyebrow">Tools LEBIHFIT</span>
+    <h2 class="disp" style="margin-top:16px">Track semuanya <span class="lime">dari satu aplikasi.</span></h2>
+    <p class="sub">Jalan di browser HP, nggak perlu download dari Play Store. Ini isinya:</p>
+  </div>
+
+  <div class="feat reveal">
+    <div class="f-vis"><div class="phone"><video data-lazy src="assets/vid/isi_data.mp4" poster="assets/img/app-isi_data.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div>
+      <span class="num">01</span>
+      <h3>Target harianmu keluar sendiri</h3>
+      <p>Isi umur, tinggi, berat, aktivitas, dan goal (cutting/bulking). Pilih kecepatan santai, normal, atau agresif. Target kalori, protein, karbo, lemak langsung jadi.</p>
+      <div class="note">Dihitung pakai <b>rumus Mifflin-St Jeor</b> (BMR → TDEE → defisit). Kamu nggak perlu ngitung manual.</div>
+      <span class="rec">Rekaman layar asli</span>
+    </div>
+  </div>
+
+  <div class="feat rev reveal">
+    <div class="f-vis two">
+      <div class="phone"><video data-lazy src="assets/vid/cari_makanan.mp4" poster="assets/img/app-cari_makanan.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="phone"><video data-lazy src="assets/vid/setengah_porsi.mp4" poster="assets/img/app-setengah_porsi.jpg" muted loop playsinline preload="none"></video></div>
+    </div>
+    <div>
+      <span class="num">02</span>
+      <h3>Makanan Indonesia, bukan makanan bule</h3>
+      <p>Ketik rendang, ayam rica, tempe bacem, opor. Kalori & protein langsung ada, tinggal tambah. Makan setengah porsi? Tap tombol minus, angkanya kehitung ulang.</p>
+      <div class="note">Contoh: <b>Ayam opor ½ porsi</b>, kalori dan protein otomatis jadi setengah. Nggak perlu timbangan dapur.</div>
+      <span class="rec">Rekaman layar asli</span>
+    </div>
+  </div>
+
+  <div class="feat reveal">
+    <div class="f-vis"><div class="phone"><video data-lazy src="assets/vid/kopi_mall.mp4" poster="assets/img/app-kopi_mall.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div>
+      <span class="num">03</span>
+      <h3>Nongkrong di mall? Tetap kecatat</h3>
+      <p>Tab <b>Mall & resto</b> isinya menu McD, HokBen, Marugame, Solaria, Starbucks, sampai boba dan kopi kekinian. Pilih, tambah, sisa jatahmu hari itu langsung kelihatan.</p>
+      <div class="note">Kopi susu gula aren reguler = <b>210 kkal</b>. Masih muat? Tools kasih tahu sisanya.</div>
+      <span class="rec">Rekaman layar asli</span>
+    </div>
+  </div>
+
+  <div class="feat rev reveal">
+    <div class="f-vis"><div class="phone"><video data-lazy src="assets/vid/checklist_protein.mp4" poster="assets/img/app-checklist_protein.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div>
+      <span class="num">04</span>
+      <h3>Satu layar buat seluruh harimu</h3>
+      <p>Lingkaran kalori, sisa jatah kalori & protein, makro, dan checklist diet harian. Catat dada ayam atau whey, checklist "Target protein tercapai" langsung centang sendiri.</p>
+      <div class="note">"Sisa <b>1.360 kkal</b> dan <b>130g protein</b> lagi." Kamu selalu tahu posisimu hari ini.</div>
+      <span class="rec">Rekaman layar asli</span>
+    </div>
+  </div>
+
+  <div class="feat reveal">
+    <div class="f-vis two">
+      <div class="phone"><video data-lazy src="assets/vid/program_latihan.mp4" poster="assets/img/app-program_latihan.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="phone"><video data-lazy src="assets/vid/mode_gym.mp4" poster="assets/img/app-mode_gym.jpg" muted loop playsinline preload="none"></video></div>
+    </div>
+    <div>
+      <span class="num">05</span>
+      <h3>Program latihan + Mode Gym</h3>
+      <p>Pilih Push/Pull/Legs, Upper/Lower, Full Body, Bro Split, atau atur sendiri per hari (ada Home Workout pakai dumbbell). Di gym, buka Mode Gym: isi kg & reps, centang set, timer istirahat jalan otomatis.</p>
+      <div class="note">Timer istirahat <b>60 dtk / 90 dtk / 2 mnt / 3 mnt</b>. Nggak perlu buka stopwatch lagi.</div>
+      <span class="rec">Rekaman layar asli</span>
+    </div>
+  </div>
+
+  <div class="feat rev reveal">
+    <div class="f-vis"><div class="phone"><video data-lazy src="assets/vid/progress_mingguan.mp4" poster="assets/img/app-progress_mingguan.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div>
+      <span class="num">06</span>
+      <h3>Satu hari kebablasan? Lihat rata-rata mingguannya</h3>
+      <p>Grafik kalori 7 hari vs target, rata-rata harian, dan rata-rata protein/karbo/lemak. Kelebihan di satu hari bisa diimbangi hari lain, jadi kamu nggak gampang nyerah.</p>
+      <div class="note">Ditambah tab <b>90 Hari</b>: total latihan, perubahan berat, tren kalori, dan peta konsistensi 13 minggu.</div>
+      <span class="rec">Rekaman layar asli</span>
+    </div>
+  </div>
+</div></section>
+
+<!-- BONUS -->
+<section class="bonus"><div class="wrap">
+  <div class="center reveal">
+    <span class="eyebrow">Bonus printable</span>
+    <h2 class="disp" style="margin-top:16px">Biar nggak mikir <span class="lime">besok makan apa.</span></h2>
+  </div>
+  <div class="grid2">
+    <div class="card reveal">
+      <img src="assets/img/kal-002.jpg" alt="Kalender menu 90 hari" data-zoom>
+      <span class="pill">Bonus 1</span>
+      <h3>Kalender Menu 90 Hari ala Warteg</h3>
+      <p>Menu harian siap ikut dalam dua versi, Cutting dan Bulking. Lauk ganti tiap hari, semua ada di warteg, kalori & protein sudah dihitung dari database tools LEBIHFIT.</p>
+    </div>
+    <div class="card reveal">
+      <img src="assets/img/bel-002.jpg" alt="Daftar belanja 90 hari" data-zoom style="max-height:330px;width:100%;object-fit:cover;object-position:top">
+      <span class="pill">Bonus 2</span>
+      <h3>Daftar Belanja Protein 13 Minggu</h3>
+      <p>Rencana belanja 90 hari buat masak sendiri / meal prep, dalam 3 pilihan budget: ±Rp150rb, ±Rp250rb, dan ±Rp350rb per minggu. Lengkap dengan checklist & ide masakan tiap minggu.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- COMPARE -->
+<section id="banding"><div class="wrap">
+  <div class="center reveal">
+    <h2 class="disp">Kenapa ini <span class="lime">pilihan paling masuk akal.</span></h2>
+    <p class="sub">Kami jujur, termasuk dua baris di mana paket ini bukan yang terbaik.</p>
+  </div>
+  <div class="tbl-wrap reveal">
+    <table>
+      <thead><tr><th></th><th class="us">Paket LEBIHFIT</th><th>Aplikasi kalori luar</th><th>Personal trainer / ahli gizi</th></tr></thead>
+      <tbody>
+        <tr><td>Biaya</td><td class="us"><span class="y">Rp99.000</span>, sekali bayar</td><td>Gratis terbatas, premium langganan bulanan</td><td>Ratusan ribu sampai jutaan per bulan</td></tr>
+        <tr><td>Makanan Indonesia</td><td class="us"><span class="y">Warteg, rumahan, mall & resto lokal</span></td><td>Banyak makanan luar, lokal sering nggak ada</td><td>Tergantung orangnya</td></tr>
+        <tr><td>Menjelaskan kenapa</td><td class="us"><span class="y">Ebook 149 halaman + 42 referensi</span></td><td>Cuma angka</td><td>Ya, lewat konsultasi</td></tr>
+        <tr><td>Program latihan</td><td class="us"><span class="y">Gym & rumah + Mode Gym</span></td><td>Biasanya terpisah / berbayar</td><td>Ya, didampingi langsung</td></tr>
+        <tr><td>Disesuaikan kondisi medismu</td><td class="us"><span class="n">Tidak</span>, ini panduan umum</td><td>Tidak</td><td><span class="y">Ya</span></td></tr>
+        <tr><td>Ada yang ngawasin kamu</td><td class="us"><span class="n">Tidak</span>, kamu sendiri yang jalanin</td><td>Tidak</td><td><span class="y">Ya</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="hint">Geser tabel ke samping buat lihat kolom lain →</p>
+  <div class="warn reveal">
+    <h4>Jangan beli ini kalau:</h4>
+    <ul>
+      <li>Kamu punya kondisi medis (diabetes, penyakit ginjal, jantung) yang butuh pengaturan makan khusus</li>
+      <li>Kamu sedang hamil atau menyusui</li>
+      <li>Kamu punya riwayat gangguan makan</li>
+      <li>Kamu cari cara turun 10 kg dalam 2 minggu. Di sini nggak ada jalan pintas.</li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- PRICING -->
+<section id="beli" style="background:var(--bg2);border-top:1px solid var(--line)"><div class="wrap">
+  <div class="center reveal">
+    <h2 class="disp">Ambil paketnya</h2>
+    <p class="sub" style="font-size:20px;color:var(--tx);font-weight:600">Satu kali bayar. <span class="lime">Langsung mulai hari ini.</span></p>
+  </div>
+  <div class="price-box reveal">
+    <div class="strike">Rp299.000</div>
+    <div class="big">Rp99.000</div>
+    <span class="save">Hemat Rp200.000 · 67%</span>
+    <div class="cd"><span>Harga promo berakhir dalam</span><div><b data-h>--</b><small>jam</small></div><div><b data-m>--</b><small>menit</small></div><div><b data-s>--</b><small>detik</small></div></div>
+    <ul class="chk" style="margin-top:22px">
+      <li>Ebook <b>Diet Hemat & Gym Pintar</b> 149 halaman (PDF)</li>
+      <li>Akses <b>tools LEBIHFIT</b>: tracker kalori, makro, latihan & progress</li>
+      <li>Database makanan warteg, rumahan, mall & resto</li>
+      <li>33 resep meal prep + program gym & workout rumah</li>
+      <li>Bonus: Kalender Menu 90 Hari (Cutting & Bulking)</li>
+      <li>Bonus: Daftar Belanja Protein 13 Minggu (3 budget)</li>
+    </ul>
+    <a class="btn" data-checkout href="#">Beli sekarang, Rp99.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="pay">Pembayaran diproses lewat Lynk.id · transfer bank, e-wallet, QRIS</p>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="wrap">
+  <div class="center reveal">
+    <h2 class="disp">Tanya jawab</h2>
+    <p class="sub">Yang biasanya ditanyain.</p>
+  </div>
+  <div class="faq">
+    <details><summary>Tools-nya harus download dari Play Store?</summary><p>Nggak. Tools LEBIHFIT jalan di browser HP atau laptop. Biar kayak aplikasi, buka di Chrome/Safari lalu pilih "Tambahkan ke Layar Utama".</p></details>
+    <details><summary>Setelah bayar, aksesnya gimana?</summary><p>Setelah pembayaran di Lynk.id berhasil, kamu dapat link ebook, bonus printable, dan akses ke tools LEBIHFIT. Kalau ada kendala, hubungi kami lewat kontak di halaman Lynk.</p></details>
+    <details><summary>Saya pemula banget, nggak pernah ke gym. Cocok?</summary><p>Cocok. Ebook mulai dari dasar (apa itu kalori, protein, makro), ada kamus gerakan bergambar, dan program workout di rumah tanpa alat.</p></details>
+    <details><summary>Harus ke gym?</summary><p>Nggak wajib. Ada program rumah 3 hari full body (tanpa alat / pakai ransel) dan 4 hari upper/lower pakai dumbbell. Di tools juga ada opsi Home Workout.</p></details>
+    <details><summary>Perlu timbangan makanan?</summary><p>Nggak. Porsi di ebook pakai ukuran sehari-hari (centong, potong, porsi tangan), dan di tools kamu tinggal atur porsinya pakai tombol.</p></details>
+    <details><summary>Seberapa akurat kalorinya?</summary><p>Angka gizi adalah perkiraan per porsi umum. Cukup akurat buat ngatur defisit, dan yang paling penting kamu konsisten. Timbangan dan cermin tetap juri sesungguhnya: ebook ngajarin cara evaluasi dan menyesuaikan.</p></details>
+    <details><summary>Bisa buat bulking juga?</summary><p>Bisa. Di tools pilih goal bulking, dan Kalender Menu 90 Hari punya versi Cutting dan Bulking.</p></details>
+    <details><summary>Ada garansi?</summary><p>Karena produk digital yang langsung bisa diakses, tidak ada refund otomatis. Tapi kalau ada masalah teknis (file nggak kebuka, nggak bisa login tools), kami bantu sampai beres.</p></details>
+  </div>
+</div></section>
+
+<!-- CLOSING -->
+<section class="closing"><div class="wrap reveal">
+  <h2 class="disp">Yang paling mahal bukan Rp99.000.<br><span class="lime">Tapi 90 hari lagi yang lewat tanpa perubahan.</span></h2>
+  <p>Tiga bulan cukup buat perubahan yang kelihatan dan kebiasaan yang nempel. Mulainya bisa dari warteg depan kos, hari ini.</p>
+  <a class="btn" href="#beli">Ambil paketnya, Rp99.000</a>
+  <p class="micro" style="margin-top:16px">Harga balik ke Rp299.000 dalam <b class="cd-inline" style="color:var(--tx)">--:--:--</b></p>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="#0b0b0b"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></i>LEBIHFIT</a>
+  <div>Lebih sedikit alasan, lebih fit.</div>
+  <div>Informasi di ebook dan tools ini bersifat edukasi, bukan nasihat medis. Untuk kondisi medis, kehamilan, atau pengobatan, konsultasikan dengan dokter atau ahli gizi. Hasil tiap orang berbeda.</div>
+  <div>© 2026 LebihFit. Semua hak dilindungi.</div>
+</div></footer>
+
+<div class="sticky" id="sticky"><div class="wrap">
+  <div><s>Rp299rb</s><span class="p">Rp99.000</span></div>
+  <a class="btn" data-checkout href="#">Ambil sekarang</a>
+</div></div>
+
+<div class="lb" id="lb"><button aria-label="Tutup">×</button><img alt=""></div>
+
+<script>
+const CHECKOUT="https://lynk.id/lebihfit/rp7zvy3pqozr/checkout?type=detail&token=.eJyrVipILErMLVayUoqOVdJRKslMzk4tgXOTMlPiC4oyk1OBAgZAfmFJJZCfn6JkZaijVJxaXJwJZCqB9OWXJObAlcIFSvMySyD80pLceLhV1bVKtQA9XSbt.axLyIA.svUUYzkV6lAWys7bKICnUuUFlUc";
+document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=CHECKOUT;a.target="_blank";a.rel="noopener"});
+
+// countdown ke tengah malam (promo harian)
+const pad=n=>String(n).padStart(2,"0");
+function tick(){
+  const now=new Date(),end=new Date(now);end.setHours(24,0,0,0);
+  let s=Math.max(0,Math.floor((end-now)/1000));
+  const h=Math.floor(s/3600),m=Math.floor(s%3600/60);s=s%60;
+  document.querySelectorAll('.cd-inline').forEach(e=>e.textContent=`${pad(h)}:${pad(m)}:${pad(s)}`);
+  const q=k=>document.querySelector(k);
+  q('[data-h]').textContent=pad(h);q('[data-m]').textContent=pad(m);q('[data-s]').textContent=pad(s);
+}
+tick();setInterval(tick,1000);
+
+// carousel
+document.querySelectorAll('[data-car]').forEach(c=>{
+  const t=c.querySelector('.track'),step=()=>t.querySelector('.slide').offsetWidth+18;
+  c.querySelector('[data-prev]').onclick=()=>t.scrollBy({left:-step(),behavior:'smooth'});
+  c.querySelector('[data-next]').onclick=()=>t.scrollBy({left:step(),behavior:'smooth'});
+});
+
+// lightbox
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.querySelectorAll('.slide img,[data-zoom]').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+
+// reveal + video play saat kelihatan
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+document.querySelectorAll('video').forEach(v=>vio.observe(v));
+
+// sticky bar muncul setelah hero
+const st=document.getElementById('sticky'),hero=document.querySelector('.hero'),buy=document.getElementById('beli');
+function sticky(){
+  const hb=hero.getBoundingClientRect().bottom,br=buy.getBoundingClientRect();
+  st.classList.toggle('on',hb<0&&!(br.top<innerHeight&&br.bottom>0));
+}
+addEventListener('scroll',sticky,{passive:true});sticky();
+</script>
+</body>
+</html>
