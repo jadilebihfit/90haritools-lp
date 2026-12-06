@@ -352,6 +352,19 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','997467216319865');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook + Tools)',content_type:'product',value:99000,currency:'IDR'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=997467216319865&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 
@@ -689,6 +702,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:48px 0 36p
 <script>
 const CHECKOUT="https://lynk.id/lebihfit/rp7zvy3pqozr/checkout?type=detail&token=.eJyrVipILErMLVayUoqOVdJRKslMzk4tgXOTMlPiC4oyk1OBAgZAfmFJJZCfn6JkZaijVJxaXJwJZCqB9OWXJObAlcIFSvMySyD80pLceLhV1bVKtQA9XSbt.axLyIA.svUUYzkV6lAWys7bKICnUuUFlUc";
 document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=CHECKOUT;a.target="_blank";a.rel="noopener"});
+document.querySelectorAll("[data-checkout]").forEach(a=>a.addEventListener("click",()=>{if(window.fbq)fbq("track","InitiateCheckout",{content_name:"Diet Hemat & Gym Pintar 90 Hari (Ebook + Tools)",value:99000,currency:"IDR",num_items:1})}));
 
 // countdown ke tengah malam (promo harian)
 const pad=n=>String(n).padStart(2,"0");
