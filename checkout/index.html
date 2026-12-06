@@ -105,7 +105,10 @@ body{margin:0;padding:0;background:var(--bg)!important;color:#203551;font-family
 /* logo HP: ukuran sama dengan LP */
 @media(max-width:640px){.co-logo{font-size:16px}.co-logo img{width:28px;height:28px}}
 </style>
-<!-- Meta Pixel: InitiateCheckout ditembak di sini, bukan di tombol LP, biar nggak dobel & nggak hilang saat pindah halaman -->
+<!-- Meta Pixel. Urutan event:
+     buka checkout       = AddPaymentInfo   (dari pixel form.id, jangan ditembak lagi di sini)
+     form terkirim       = InitiateCheckout (kode di bawah)
+     sudah bayar (lunas) = Purchase         (pixel halaman sukses form.id) -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -114,7 +117,22 @@ t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','997467216319865');
 fbq('track','PageView');
-fbq('track','InitiateCheckout',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook + Tools)',value:99000,currency:'IDR',num_items:1});
+// InitiateCheckout: hanya saat form.id sukses membuat order (POST .../api/order), bukan saat tombol diklik dengan data salah
+(function(){
+  var X=XMLHttpRequest.prototype,open=X.open,sent=false;
+  X.open=function(m,u){
+    if(/^post$/i.test(m)&&String(u).split('?')[0].endsWith('/order'))this.addEventListener('load',function(){
+      try{
+        var d=this.responseType==='json'?this.response:JSON.parse(this.responseText);
+        if(sent||!d||!d.success||d.isDuplicateOrder)return;
+        sent=true;
+        var o=d.data||{};
+        fbq('track','InitiateCheckout',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook + Tools)',value:99000,currency:'IDR',num_items:1},o._id?{eventID:'ic_'+o._id}:{});
+      }catch(e){}
+    });
+    return open.apply(this,arguments);
+  };
+})();
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=997467216319865&ev=PageView&noscript=1"></noscript>
 <!-- End Meta Pixel -->
