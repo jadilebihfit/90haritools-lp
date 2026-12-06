@@ -641,7 +641,7 @@ fbq('track','ViewContent',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook 
       <li>Bonus: Kalender Menu 90 Hari (Cutting & Bulking)</li>
       <li>Bonus: Daftar Belanja Protein 13 Minggu (3 budget)</li>
     </ul>
-    <a class="btn" data-checkout href="/checkout/">Beli sekarang, Rp99.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn" data-checkout href="checkout/index.html">Beli sekarang, Rp99.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <p class="pay">Bayar pakai QRIS atau virtual account BRI, BCA, BNI, Mandiri</p>
   </div>
 </div></section>
@@ -695,13 +695,13 @@ fbq('track','ViewContent',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook 
 
 <div class="sticky" id="sticky"><div class="wrap">
   <div><s>Rp299rb</s><span class="p">Rp99.000</span></div>
-  <a class="btn" data-checkout href="/checkout/">Ambil sekarang</a>
+  <a class="btn" data-checkout href="checkout/index.html">Ambil sekarang</a>
 </div></div>
 
 <div class="lb" id="lb"><button aria-label="Tutup">×</button><img alt=""></div>
 
 <script>
-const CHECKOUT="/checkout/"+location.search; // bawa utm/fbclid iklan ke halaman checkout
+const CHECKOUT=(location.protocol==="file:"?"checkout/index.html":"/checkout/")+location.search; // bawa utm/fbclid iklan ke halaman checkout
 document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=CHECKOUT});
 
 // countdown ke tengah malam (promo harian)
