@@ -36,7 +36,8 @@ body{margin:0;padding:0;background:var(--bg)!important;color:#203551;font-family
 .co a.co-back{color:var(--mut);font-size:14px;font-weight:500}.co a.co-back:hover{color:var(--tx)}
 
 .co-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:start;padding-top:56px;padding-bottom:80px}
-.co-info{position:sticky;top:32px}
+.co-img{display:block;margin-top:24px}
+.co-img img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .co h1{font-size:clamp(28px,4.2vw,42px);font-weight:700;line-height:1.18;letter-spacing:-.01em;color:var(--tx)}
 .co h1 span{color:var(--lime)}
 .co-sub{color:var(--mut);margin-top:14px!important}
@@ -95,13 +96,14 @@ body{margin:0;padding:0;background:var(--bg)!important;color:#203551;font-family
   .co-w{padding:0 18px}
   .co-nav .co-w{height:58px}
   .co-grid{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:28px;padding-bottom:48px}
-  .co-info{position:static}
   .co-prod{margin-top:20px;padding-top:20px}
   .co-prod img{width:68px}
   .co-prod strong{font-size:26px}
   .co ul.co-chk{display:none}
   .co-form{padding:20px 16px}
 }
+/* logo HP: ukuran sama dengan LP */
+@media(max-width:640px){.co-logo{font-size:16px}.co-logo img{width:28px;height:28px}}
 </style>
 <!-- Meta Pixel: InitiateCheckout ditembak di sini, bukan di tombol LP, biar nggak dobel & nggak hilang saat pindah halaman -->
 <script>
@@ -128,6 +130,7 @@ fbq('track','InitiateCheckout',{content_name:'Diet Hemat & Gym Pintar 90 Hari (E
     <div class="co-info">
       <h1>Selangkah lagi, <span>mulai hari ini.</span></h1>
       <p class="co-sub">Isi data, pilih cara bayar, selesai.</p>
+      <a class="co-img" href="#form"><img src="/assets/img/lebihfit-tools.webp" width="800" height="800" alt="Tools LEBIHFIT: diet & gym tracker yang ngerti makanan Indonesia"></a>
       <div class="co-prod">
         <img src="/assets/img/eb-001.jpg" alt="Cover ebook Diet Hemat & Gym Pintar">
         <div><b>Tools LEBIHFIT + Ebook Diet Hemat & Gym Pintar</b><strong>Rp99.000</strong><small>Sekali bayar, belum termasuk biaya admin</small></div>
@@ -142,7 +145,7 @@ fbq('track','InitiateCheckout',{content_name:'Diet Hemat & Gym Pintar 90 Hari (E
       </ul>
     </div>
 
-    <div class="co-form">
+    <div class="co-form" id="form">
       <p class="co-load">Memuat form pemesanan…<br><a href="https://lebihfit.form.id/panduangymdandiet">Nggak muncul? Buka form di sini</a></p>
 <!-- embed form.id -->
 <mengantar-form-widget id="mengantar-form-widget" url="panduangymdandiet" domain="lebihfit.form.id"  embed="true"
