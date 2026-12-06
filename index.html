@@ -394,7 +394,7 @@ fbq('track','ViewContent',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook 
       <div class="ctas">
         <a class="btn" href="#beli">Ambil paketnya, Rp99.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <p class="micro">Sekali bayar · akses tools + ebook PDF · pembayaran aman via Lynk.id</p>
+      <p class="micro">Sekali bayar · akses tools + ebook PDF · bayar via QRIS / virtual account</p>
     </div>
     <div class="hero-vis">
       <div class="hv"><span class="chip">Tools LEBIHFIT</span><div class="phone"><video src="assets/vid/sisa_kalori.mp4" poster="assets/img/app-sisa_kalori.jpg" autoplay muted loop playsinline preload="metadata"></video></div></div>
@@ -641,8 +641,8 @@ fbq('track','ViewContent',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook 
       <li>Bonus: Kalender Menu 90 Hari (Cutting & Bulking)</li>
       <li>Bonus: Daftar Belanja Protein 13 Minggu (3 budget)</li>
     </ul>
-    <a class="btn" data-checkout href="#">Beli sekarang, Rp99.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <p class="pay">Pembayaran diproses lewat Lynk.id · transfer bank, e-wallet, QRIS</p>
+    <a class="btn" data-checkout href="/checkout/">Beli sekarang, Rp99.000 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="pay">Bayar pakai QRIS atau virtual account BRI, BCA, BNI, Mandiri</p>
   </div>
 </div></section>
 
@@ -654,7 +654,7 @@ fbq('track','ViewContent',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook 
   </div>
   <div class="faq">
     <details><summary>Tools-nya harus download dari Play Store?</summary><p>Nggak. Tools LEBIHFIT jalan di browser HP atau laptop. Biar kayak aplikasi, buka di Chrome/Safari lalu pilih "Tambahkan ke Layar Utama".</p></details>
-    <details><summary>Setelah bayar, aksesnya gimana?</summary><p>Setelah pembayaran di Lynk.id berhasil, kamu dapat link ebook, bonus printable, dan akses ke tools LEBIHFIT. Kalau ada kendala, hubungi kami lewat kontak di halaman Lynk.</p></details>
+    <details><summary>Setelah bayar, aksesnya gimana?</summary><p>Setelah pembayaran berhasil, kamu dapat link ebook, bonus printable, dan akses ke tools LEBIHFIT. Kalau ada kendala, hubungi kami lewat DM Instagram @lebihfit.</p></details>
     <details><summary>Saya pemula banget, nggak pernah ke gym. Cocok?</summary><p>Cocok. Ebook mulai dari dasar (apa itu kalori, protein, makro), ada kamus gerakan bergambar, dan program workout di rumah tanpa alat.</p></details>
     <details><summary>Harus ke gym?</summary><p>Nggak wajib. Ada program rumah 3 hari full body (tanpa alat / pakai ransel) dan 4 hari upper/lower pakai dumbbell. Di tools juga ada opsi Home Workout.</p></details>
     <details><summary>Perlu timbangan makanan?</summary><p>Nggak. Porsi di ebook pakai ukuran sehari-hari (centong, potong, porsi tangan), dan di tools kamu tinggal atur porsinya pakai tombol.</p></details>
@@ -695,15 +695,14 @@ fbq('track','ViewContent',{content_name:'Diet Hemat & Gym Pintar 90 Hari (Ebook 
 
 <div class="sticky" id="sticky"><div class="wrap">
   <div><s>Rp299rb</s><span class="p">Rp99.000</span></div>
-  <a class="btn" data-checkout href="#">Ambil sekarang</a>
+  <a class="btn" data-checkout href="/checkout/">Ambil sekarang</a>
 </div></div>
 
 <div class="lb" id="lb"><button aria-label="Tutup">×</button><img alt=""></div>
 
 <script>
-const CHECKOUT="https://lynk.id/lebihfit/rp7zvy3pqozr/checkout?type=detail&token=.eJyrVipILErMLVayUoqOVdJRKslMzk4tgXOTMlPiC4oyk1OBAgZAfmFJJZCfn6JkZaijVJxaXJwJZCqB9OWXJObAlcIFSvMySyD80pLceLhV1bVKtQA9XSbt.axLyIA.svUUYzkV6lAWys7bKICnUuUFlUc";
-document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=CHECKOUT;a.target="_blank";a.rel="noopener"});
-document.querySelectorAll("[data-checkout]").forEach(a=>a.addEventListener("click",()=>{if(window.fbq)fbq("track","InitiateCheckout",{content_name:"Diet Hemat & Gym Pintar 90 Hari (Ebook + Tools)",value:99000,currency:"IDR",num_items:1})}));
+const CHECKOUT="/checkout/"+location.search; // bawa utm/fbclid iklan ke halaman checkout
+document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=CHECKOUT});
 
 // countdown ke tengah malam (promo harian)
 const pad=n=>String(n).padStart(2,"0");
